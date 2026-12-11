@@ -1,0 +1,1 @@
+"""pytest package for FFXIV Gear Score CLI."""

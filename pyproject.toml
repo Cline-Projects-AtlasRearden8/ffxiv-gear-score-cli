@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffxiv-gear-score-cli"
+version = "0.1.0"
+description = "Python CLI for FFXIV gear score computation and BiS tracking"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["ffxiv", "gear", "score", "biis", "best-in-slot"]
+
+[project.scripts]
+ffxiv-gear-score = "ffxiv_gear_score.cli:main"
+
+[tool.pytest]
+testpaths = ["tests"]
+pythonpath = ["."]
